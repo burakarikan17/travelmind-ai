@@ -34,18 +34,19 @@ Dil modellerinin var olmayan mekan uydurma riskine (halüsinasyon) karşı, Gemi
 
 ## 🚦 Mevcut Durum
 
-Proje, geliştirme hızına göre 25 günden **20 güne** revize edilmiş bir staj takvimine göre ilerliyor (5 gün teknoloji öğrenimi + 15 gün geliştirme). Detaylı takvim için: [docs/DEVELOPMENT_PLAN.md](./docs/DEVELOPMENT_PLAN.md)
+Staj kapsamında 20 günlük takvimle geliştirildi (5 gün teknoloji öğrenimi + 15 gün geliştirme). Detaylı takvim: [docs/DEVELOPMENT_PLAN.md](./docs/DEVELOPMENT_PLAN.md)
 
-**Tamamlanan fazlar:**
-- ✅ Faz 1 — Kullanıcı sistemi (Supabase Auth: kayıt/giriş/çıkış, korumalı route'lar)
-- ✅ Faz 2 — Seyahat formu (React Hook Form + Zod validasyonu)
-- ✅ Faz 3 — Backend + Gemini entegrasyonu (yapılandırılmış JSON plan üretimi, JWT doğrulama, rate limiting, Nominatim yer doğrulama, Supabase cache mekanizması)
-- ✅ Faz 4 — Sonuç ekranı (plan kartları, React Leaflet harita, Open-Meteo hava durumu, canlı kur çevirme, tasarım sistemi)
+**Tamamlanan özellikler:**
+- ✅ Kullanıcı sistemi (Supabase Auth: kayıt/giriş/çıkış, korumalı route'lar)
+- ✅ Seyahat formu (React Hook Form + Zod validasyonu)
+- ✅ Backend + Gemini entegrasyonu (yapılandırılmış JSON plan üretimi, JWT doğrulama, rate limiting, Nominatim yer doğrulama, Supabase cache)
+- ✅ Sonuç ekranı (plan kartları, React Leaflet harita, Open-Meteo hava durumu, canlı kur çevirme, tasarım sistemi)
+- ✅ Favoriler (plan favorileme, favoriler sayfası)
+- ✅ PDF export (jsPDF, Türkçe karakter desteği için gömülü Roboto font)
+- ✅ Mobil uyumlu navigasyon
 
-**Kalan fazlar:**
-- Faz 5 — Favorileme (plan/mekan) ve PDF export (jsPDF)
-- Faz 6 — Sorun giderme ve iyileştirme (bilinen teknik borçların temizlenmesi, responsive son kontroller)
-- Faz 7 — Son gözden geçirme ve yayın hazırlığı (uçtan uca test, deploy, dokümantasyon teyidi)
+**Sıradaki adım:**
+- Frontend → Vercel, backend → Render deploy
 
 ---
 
