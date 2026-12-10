@@ -186,4 +186,4 @@ Tüm mimari kararlar, veri şeması, API sözleşmesi ve prompt tasarımı `/doc
 
 ## 👨‍💻 Geliştirici
 
-Burak Arıkan (Yazılım Mühendisliği 3.Sınıf Öğrencisi)
+Burak Arıkan
